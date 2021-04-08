@@ -7,3 +7,13 @@
 ### 백엔드 규칙 
 - 함께 멀리 가는 짝 페어 프로그래밍을 지향한다. 
 - 긍정적인 피드백을 제공한다. 부정적인 피드백은 금지.
+
+### Repository
+- 공유하는 저장소 : https://github.com/okstring/todo-list
+
+### Branch
+||Local|Origin|Upstream|
+|---|---|---|---|
+|URL|  |okstring/todo-list|codesquad-members-2021/todo-list|
+|Branch|클래스별(예시: BE-feature-init) |be-dev, ios-dev, <br/>team-06(iOS + BE), 클래스별(예시: BE-feature-init) |team-06|
+|Rule|개인의 branch에서 작업|클래스별 완성된 기능 be-dev, ios-dev에 PR open<br/> 팀원끼리 코드 리뷰 후 머지|origin be-dev, ios-dev를 upstream team-06에 PR|
