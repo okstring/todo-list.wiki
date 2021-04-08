@@ -16,4 +16,4 @@
 |---|---|---|---|
 |URL|  |okstring/todo-list|codesquad-members-2021/todo-list|
 |Branch|클래스별(예시: BE-feature-init) |be-dev, ios-dev, <br/>team-06(iOS + BE), 클래스별(예시: BE-feature-init) |team-06|
-|Rule|개인의 branch에서 작업|클래스별 완성된 기능 be-dev, ios-dev에 PR open<br/> 팀원끼리 코드 리뷰 후 머지|origin be-dev, ios-dev를 upstream team-06에 PR|
+|Rule|클래스별 branch에서 작업|클래스별 완성된 기능 be-dev, ios-dev에 PR open<br/> 팀원끼리 코드 리뷰 후 머지|origin be-dev, ios-dev를 upstream team-06에 PR|
