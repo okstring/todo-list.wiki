@@ -1,5 +1,5 @@
 ### team06-todo URL 
-https://13.124.169.220:8080
+http://13.124.169.220:8080
 
 ***
 
@@ -112,5 +112,58 @@ Response Body
     "contents": "하이",
     "columnType": 2,
     "createdDateTime": "2021-04-15T00:55:49"
+}
+```
+
+### `DELETE /api/cards/:id/delete`
+
+Response Body
+
+```
+{
+    "id": 4,
+    "title": "안녕",
+    "contents": "하이",
+    "columnType": 2,
+    "createdDateTime": "2021-04-15T00:55:49"
+}
+```
+
+### `GET /api/actions/show`
+
+Response Body
+
+```
+{
+    "actions": [
+        {
+            "cardTitle": "제목",
+            "columnFrom": 0,
+            "columnTo": 0,
+            "actionType": "ADD",
+            "createdDateTime": "2021-04-15T00:55:49"
+        },
+        {
+            "cardTitle": "제목",
+            "columnFrom": 0,
+            "columnTo": 2,
+            "actionType": "MOVE",
+            "createdDateTime": "2021-04-15T01:57:07"
+        },
+        {
+            "cardTitle": "안녕",
+            "columnFrom": 0,
+            "columnTo": 0,
+            "actionType": "UPDATE",
+            "createdDateTime": "2021-04-15T01:59:34"
+        },
+        {
+            "cardTitle": "안녕",
+            "columnFrom": 0,
+            "columnTo": 0,
+            "actionType": "DELETE",
+            "createdDateTime": "2021-04-15T02:40:25"
+        }
+    ]
 }
 ```
